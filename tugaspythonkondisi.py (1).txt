@@ -1,0 +1,11 @@
+harga = 95000
+jumlah = 3
+total = harga * jumlah
+
+if total > 250000:
+    diskon = total * 0.10
+    print("Total:", total)
+    print("Diskon:", diskon)
+    print("Total bayar:", total - diskon)
+else:
+    print("Diskon: Tidak ada")
